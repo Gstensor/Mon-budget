@@ -1,5 +1,5 @@
-const CACHE='mon-budget-ultimate-shell-3-0-0';
-const FILES=['./','./index.html','./style.css','./manifest.webmanifest','./icon-192.png','./icon-512.png','./src/app.mjs','./src/storage.mjs','./src/analytics.mjs','./src/import.mjs'];
+const CACHE='mon-budget-ultimate-shell-3-0-flat-1';
+const FILES=['./','./index.html','./style.css','./manifest.webmanifest','./icon-192.png','./icon-512.png','./app.js'];
 const url=p=>new URL(p,self.registration.scope).href;
 const shell=new Set(FILES.map(url));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(async c=>{
